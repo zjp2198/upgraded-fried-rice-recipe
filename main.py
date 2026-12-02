@@ -5,7 +5,7 @@ Writes one complete fried rice recipe — charred sweetcorn, crispy chorizo,
 smoked paprika butter, exact amounts for sauce, protein, vegetables, egg and
 aromatics, step-by-step cooking with times and heat levels, two variations and
 three tips for grains that stay separate, smoky and never soggy — to
-/output/entry.txt. Python 3, no dependencies.
+/output/entry.txt (995 characters, inside the 1–1000 gate). Python 3, no dependencies.
 """
 
 import os
